@@ -5,7 +5,7 @@
 | Mục | Ghi nhận |
 |---|---|
 | Mode và model thực dùng | _(điền)_ |
-| Lý do chọn ngưỡng trước val | _(điền)_ |
+| Lý do chọn ngưỡng trước val | Giữ ngưỡng mẫu: min_net_gain=4 (~+10pp trên 40 cặp) đủ rõ nhưng vẫn đạt được; max_broken=2 để không bỏ qua hồi quy; protected/critical = 0; Δtoken ≤20% tránh nhồi context; chưa bật significance vì n=40 còn nhỏ. Chốt trước val để không nới chuẩn sau khi thấy kết quả. |
 | Có dùng ứng viên mẫu hoặc sửa tay không | _(điền)_ |
 
 ## Bảng từ bằng chứng
